@@ -2038,7 +2038,7 @@
 
   function roomLabelPx() { return Math.round(LABEL_SIZES[labelSize] * 1.15); }
 
-  function formatMetres(pxLen) { return (pxLen / pixelsPerMetre).toFixed(2) + 'm'; }
+  function formatMetres(pxLen) { return (pxLen / pixelsPerMetre).toFixed(1) + 'm'; }
 
   function render(exportClean = false) {
     const w = window.innerWidth, h = window.innerHeight;
